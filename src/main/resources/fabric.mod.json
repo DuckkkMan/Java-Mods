@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ruby_emerald_expansion",
+  "version": "${version}",
+  "name": "Ruby & Emerald Expansion",
+  "description": "Adds ruby resources and adjusts underground ore generation.",
+  "authors": ["DuckkkMan"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.duckkkman.rubyemerald.RubyEmeraldMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
